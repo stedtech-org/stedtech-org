@@ -3,6 +3,14 @@
     <img src="https://komarev.com/ghpvc/?username=stedtech-org" alt="stedtech-org" />
   </a>
 </p>
+
+# StedTechOrganization™
+<a href="https://stedtechorg.github.io/home">HP</a>
+
+<br>
+<br>
+
+### Skills
 <p>
   <img alt="web skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,jquery,nodejs,ruby" />
 <br>
