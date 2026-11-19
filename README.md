@@ -15,7 +15,7 @@
 <p>
   <img alt="web skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,jquery,nodejs,ruby" />
 <br>
-<img alt="other skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=python,c,cpp,cs,unity,arduino" />
+<img alt="other skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=python,c,cpp,cs,unreal,arduino" />
 <br>
 <img alt="tool skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=git,github,vscode,visualstudio,webstorm,idea" />
 <br>
